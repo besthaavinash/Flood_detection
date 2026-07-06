@@ -1,0 +1,5 @@
+data/
+src/model/generate_data.py
+src/model/train.py
+*.md
+.gitignore
